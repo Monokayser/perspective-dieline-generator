@@ -1,5 +1,5 @@
 <p align="center">
-  <img src=".github/assets/banner.svg" width="100%" alt="Perspective Dieline Generator: from a photo of a package to an editable 1:1 vector dieline">
+  <picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/banner-dark.svg"><img src=".github/assets/banner-light.svg" width="100%" alt="Perspective Dieline Generator"></picture>
 </p>
 
 <p align="center">
@@ -16,11 +16,11 @@
 <p align="center">
   <a href="https://github.com/Monokayser/perspective-dieline-generator/releases/latest"><img src="https://img.shields.io/github/v/release/Monokayser/perspective-dieline-generator?style=flat-square&color=1f2937" alt="Latest release"></a>
   <a href="https://github.com/Monokayser/perspective-dieline-generator/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/Monokayser/perspective-dieline-generator/ci.yml?branch=main&style=flat-square&label=tests" alt="Test status"></a>
-  <img src="https://img.shields.io/badge/TypeScript-1f2937?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
-  <img src="https://img.shields.io/badge/React-19-1f2937?style=flat-square&logo=react&logoColor=white" alt="React 19">
-  <img src="https://img.shields.io/badge/Tauri-2-1f2937?style=flat-square&logo=tauri&logoColor=white" alt="Tauri 2">
-  <img src="https://img.shields.io/badge/OpenCV.js-1f2937?style=flat-square&logo=opencv&logoColor=white" alt="OpenCV.js">
-  <img src="https://img.shields.io/badge/License-MIT-1f2937?style=flat-square" alt="License MIT">
+  <img src="https://img.shields.io/badge/TypeScript-1f2937?style=flat-square&labelColor=1f2937&logo=typescript&logoColor=white" alt="TypeScript">
+  <img src="https://img.shields.io/badge/React-19-1f2937?style=flat-square&labelColor=1f2937&logo=react&logoColor=white" alt="React 19">
+  <img src="https://img.shields.io/badge/Tauri-2-1f2937?style=flat-square&labelColor=1f2937&logo=tauri&logoColor=white" alt="Tauri 2">
+  <img src="https://img.shields.io/badge/OpenCV.js-1f2937?style=flat-square&labelColor=1f2937&logo=opencv&logoColor=white" alt="OpenCV.js">
+  <img src="https://img.shields.io/badge/License-MIT-1f2937?style=flat-square&labelColor=1f2937" alt="License MIT">
 </p>
 
 ![Dark-theme dieline editor](docs/screenshots/dark-workbench.png)
@@ -104,11 +104,14 @@ Runtime dependencies are declared in `package.json` and `src-tauri/Cargo.toml`; 
 
 ## Screenshots
 
-![Dark analysis workspace](docs/screenshots/analysis-workspace.png)
+<p align="center">
+  <img src="docs/screenshots/analysis-workspace.png" width="49%" alt="Dark analysis workspace">
+  <img src="docs/screenshots/light-workbench.png" width="49%" alt="Light-theme dieline editor">
+</p>
 
-![Light-theme dieline editor](docs/screenshots/light-workbench.png)
-
-![Responsive 360 px workbench](docs/screenshots/mobile-workbench.png)
+<p align="center">
+  <img src="docs/screenshots/mobile-workbench.png" width="220" alt="The workbench on a phone">
+</p>
 
 The supplied visual references and QA screenshots were private design guidance only and are not included in application or release artifacts.
 
