@@ -1,14 +1,39 @@
-# Perspective Dieline Generator
+<p align="center">
+  <img src=".github/assets/banner.svg" width="100%" alt="Perspective Dieline Generator: from a photo of a package to an editable 1:1 vector dieline">
+</p>
 
-Local-first software for turning a perspective package photograph into confirmed measurements and an editable 1:1 vector dieline. One React/TypeScript/Vite workbench powers both the GitHub Pages web app and the Tauri 2 Windows desktop app.
+<p align="center">
+  Turn a photo of a package into confirmed measurements and an editable dieline. It runs in the browser or as a Windows app, and your images stay on your device.
+</p>
 
-**Designed and developed by S. M. Monowar Kayser.**
+<p align="center">
+  <a href="https://monokayser.github.io/perspective-dieline-generator/"><b>Open the web app</b></a> ·
+  <a href="https://github.com/Monokayser/perspective-dieline-generator/releases/latest">Download for Windows</a> ·
+  <a href="docs/USER_GUIDE.md">User guide</a> ·
+  <a href="docs/TEST_REPORT.md">Test report</a>
+</p>
 
-[Open the web app](https://monokayser.github.io/perspective-dieline-generator/) | [Windows v1.1.2 download](https://github.com/Monokayser/perspective-dieline-generator/releases/download/v1.1.2/Perspective-Dieline-Generator-Setup-v1.1.2.exe) | [GitHub release](https://github.com/Monokayser/perspective-dieline-generator/releases/tag/v1.1.2) | [User guide](docs/USER_GUIDE.md) | [Test report](docs/TEST_REPORT.md)
-
-**Windows EXE installer:** [Download Perspective Dieline Generator v1.1.2](https://github.com/Monokayser/perspective-dieline-generator/releases/download/v1.1.2/Perspective-Dieline-Generator-Setup-v1.1.2.exe)
+<p align="center">
+  <a href="https://github.com/Monokayser/perspective-dieline-generator/releases/latest"><img src="https://img.shields.io/github/v/release/Monokayser/perspective-dieline-generator?style=flat-square&color=1f2937" alt="Latest release"></a>
+  <a href="https://github.com/Monokayser/perspective-dieline-generator/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/Monokayser/perspective-dieline-generator/ci.yml?branch=main&style=flat-square&label=tests" alt="Test status"></a>
+  <img src="https://img.shields.io/badge/TypeScript-1f2937?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
+  <img src="https://img.shields.io/badge/React-19-1f2937?style=flat-square&logo=react&logoColor=white" alt="React 19">
+  <img src="https://img.shields.io/badge/Tauri-2-1f2937?style=flat-square&logo=tauri&logoColor=white" alt="Tauri 2">
+  <img src="https://img.shields.io/badge/OpenCV.js-1f2937?style=flat-square&logo=opencv&logoColor=white" alt="OpenCV.js">
+  <img src="https://img.shields.io/badge/License-MIT-1f2937?style=flat-square" alt="License MIT">
+</p>
 
 ![Dark-theme dieline editor](docs/screenshots/dark-workbench.png)
+
+## How it works
+
+```mermaid
+flowchart LR
+    S["Source<br>add a photo"] --> A["Analyze<br>find the edges"]
+    A --> M["Measure<br>confirm sizes"]
+    M --> D["Design<br>edit the dieline"]
+    D --> E["Deliver<br>SVG, PDF, DXF and more"]
+```
 
 ## Features
 
@@ -34,9 +59,9 @@ The web app uses the browser download location because public websites cannot re
 
 ## Install and use
 
-Download the v1.1.2 installer from the [Latest release](https://github.com/Monokayser/perspective-dieline-generator/releases/latest). The installer includes the offline WebView2 runtime and installs per user. A portable ZIP and sample pack are also attached.
+Download the installer from the [Latest release](https://github.com/Monokayser/perspective-dieline-generator/releases/latest). The installer includes the offline WebView2 runtime and installs per user. A portable ZIP and sample pack are also attached.
 
-The v1.1.2 artifacts are **unsigned** because no trusted Authenticode certificate was supplied. Windows SmartScreen may warn. Verify the downloaded file against `SHA256SUMS.txt`; no Authenticode claim is made for this release.
+The Windows files are **unsigned** because no trusted Authenticode certificate was supplied. Windows SmartScreen may warn. Verify the downloaded file against `SHA256SUMS.txt`; no Authenticode claim is made for this release.
 
 ## Local development
 
@@ -92,3 +117,7 @@ The supplied visual references and QA screenshots were private design guidance o
 See [User guide](docs/USER_GUIDE.md), [Calibration](docs/CALIBRATION_GUIDE.md), [Architecture](docs/ARCHITECTURE.md), [CV pipeline](docs/COMPUTER_VISION.md), [Templates](docs/TEMPLATES.md), [Deployment](docs/DEPLOYMENT.md), [Privacy and limitations](docs/PRIVACY_AND_LIMITATIONS.md), [Security](SECURITY.md), and [Troubleshooting](docs/TROUBLESHOOTING.md).
 
 Known limits include single-image ambiguity, unsigned Windows binaries, browser-controlled web download locations, and the need to verify physical prototypes before manufacturing.
+
+## Author
+
+Designed and developed by **S. M. Monowar Kayser** ([@Monokayser](https://github.com/Monokayser)).
